@@ -12,8 +12,6 @@ Bei der Reservierung sollten folgende Angaben gemacht werden:
 - Zieladresse.
 - Anzahl und Größe der Gepäckstücke.
 
-Über [Firstride](https://firstride.at/ können Kunden ihren Flughafentransfer planen und die notwendigen Buchungsinformationen angeben.
-
 2. Flugüberwachung für eine bessere Planung
 
 Flugverspätungen können die Ankunftsplanung beeinflussen. Deshalb ist eine Flugüberwachung bei der Organisation eines Flughafentransfers besonders hilfreich.
